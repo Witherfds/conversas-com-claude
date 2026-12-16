@@ -1,0 +1,29 @@
+# Configurações do blog
+title: Conversas com o Claude
+description: Textos e trechos das minhas conversas com o Claude.
+author: "Autor anônimo"  # use um pseudônimo, nunca o seu nome
+lang: pt-BR
+timezone: America/Sao_Paulo
+
+# Preencha quando o repositório existir (ex.: se o repositório for "blog", use "/blog")
+baseurl: "/conversas-com-claude"
+url: "https://witherfds.github.io"
+
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+permalink: /:year/:month/:day/:title/
+
+minima:
+  date_format: "%d/%m/%Y"
+
+header_pages:
+  - posts.md
+  - sobre.md
+
+exclude:
+  - MODELO-DE-POST.md
+  - README.md
+  - PRIVACIDADE.md
